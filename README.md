@@ -6,3 +6,4 @@ Bu depoda derslerde ve kendi çalışmalarımda öğrendiğim konuları kısa no
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | Private ve Public Erişim Belirleyicileri | [oop/private-public.md](oop/private-public.md) |
